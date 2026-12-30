@@ -1,1 +1,1 @@
-# CodeCompanion
+# AI Startup
